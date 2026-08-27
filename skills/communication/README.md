@@ -1,7 +1,7 @@
-# Communication Skills
+# Communication skills
 
-Skills for agent communication capabilities.
+How the agent talks, not what it builds.
 
-## Available Skills
-
-*Placeholder for skill listings*
+| Skill | Use when |
+| --- | --- |
+| [token-efficient](token-efficient/) | Fewer chat/context tokens; no filler; tighter tool use |

@@ -1,7 +1,5 @@
-# Data Processing Skills
+# Data processing skills
 
-Skills for data transformation, parsing, and analysis.
-
-## Available Skills
-
-*Placeholder for skill listings*
+| Skill | Use when |
+| --- | --- |
+| [tabular-data](tabular-data/) | CSV / JSON / JSONL / YAML transform, profile, validate |
